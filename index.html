@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loading...</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:rgb(255, 255, 255);
+  color:red;
+  font-family:Arial;
+  flex-direction:column;
+}
+
+.loader{
+  font-size:30px;
+  letter-spacing:3px;
+  animation:blink 1s infinite;
+}
+
+@keyframes blink{
+  50%{opacity:0.3;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="loader">LOADING PORTFOLIO...</div>
+
+<script>
+  setTimeout(()=>{
+    window.location.href="main.html";
+  },2500);
+</script>
+
+</body>
+</html>
